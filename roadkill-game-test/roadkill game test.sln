@@ -1,0 +1,19 @@
+﻿Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio 2012
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "roadkill game test", "roadkill game test.csproj", "{DAF465AD-B707-4C76-AE0D-767D9072BCFD}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+	Debug|Any CPU = Debug|Any CPU
+	ExportDebug|Any CPU = ExportDebug|Any CPU
+	ExportRelease|Any CPU = ExportRelease|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{DAF465AD-B707-4C76-AE0D-767D9072BCFD}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{DAF465AD-B707-4C76-AE0D-767D9072BCFD}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{DAF465AD-B707-4C76-AE0D-767D9072BCFD}.ExportDebug|Any CPU.ActiveCfg = ExportDebug|Any CPU
+		{DAF465AD-B707-4C76-AE0D-767D9072BCFD}.ExportDebug|Any CPU.Build.0 = ExportDebug|Any CPU
+		{DAF465AD-B707-4C76-AE0D-767D9072BCFD}.ExportRelease|Any CPU.ActiveCfg = ExportRelease|Any CPU
+		{DAF465AD-B707-4C76-AE0D-767D9072BCFD}.ExportRelease|Any CPU.Build.0 = ExportRelease|Any CPU
+	EndGlobalSection
+EndGlobal
